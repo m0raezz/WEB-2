@@ -14,9 +14,9 @@ Repositório com as atividades, exercícios e projetos desenvolvidos na discipli
 | 04 | ✅ | [Aula 4 — 17/08/2026](https://github.com/m0raezz/WEB-2/tree/main/AULA%203%20e%204%2010_08%20e%2017_08) |
 | 05 | ✅ | [Aula 5 — 14/09/2026](https://github.com/m0raezz/WEB-2/tree/main/AULA%205%20-%2014_09_2026) |
 | 06 | ✅ | [Aula 6 — 21/09/2026](https://github.com/m0raezz/WEB-2/tree/main/AULA%206%20-%2021_09_2026) |
-| 07 | ⏳ | [Aula 7 — 24/09/2026](https://github.com/m0raezz/WEB-2/tree/main/TRABALHO%20AULA%207) |
+| 07 | ✅ | [Aula 7 — 24/09/2026](https://github.com/m0raezz/WEB-2/tree/main/TRABALHO%20AULA%207) |
 | 08 | ⏳ | *Aguardando próxima aula* |
-| 09 | ⏳ | [Aula 6 — 24/09/2026](https://github.com/m0raezz/WEB-2/tree/main/AULA%206%20-%2021_09_2026) |
+| 09 | ✅ | [Aula 5 — 10/09/2026](https://github.com/m0raezz/WEB-2/tree/main/TRABALHO%20AULA%209) |
 | 10 | ✅ | [Aula 10 — 16/11/2026](https://github.com/m0raezz/WEB-2/tree/main/AULA%2010%20-%2016_11_2026) |
 | 11 | ✅ | [Aula 11 — 16/11/2026](https://github.com/m0raezz/WEB-2/tree/main/AULA%2011%20-%2016_11_2026) |
 | 12 | ⏳ | *Aguardando próxima aula* |
